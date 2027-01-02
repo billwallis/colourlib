@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "colourlib"
-version = "0.0.1"
+version = "0.0.2"
 description = "Colouring utilities."
 authors = [{name = "billwallis"}]
 maintainers = [{name = "billwallis"}]
@@ -16,9 +16,11 @@ urls.Issues = "https://github.com/billwallis/colourlib/issues"
 urls.Documentation = "https://github.com/billwallis/colourlib/blob/main/README.md"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
